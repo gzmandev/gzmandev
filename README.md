@@ -29,7 +29,7 @@
 
 ### 🖥️ Backend, Datos & BI
 <p>
-  <img src="https://skillicons.dev/icons?i=dotnet,mysql,postgres,supabase,firebase" />
+  <img src="https://skillicons.dev/icons?i=laravel,dotnet,mysql,postgres,supabase,firebase" />
 </p>
 
 > **Bases de datos & Analytics:** SQL Server (Stored Procedures, Triggers, Transacciones, ETL con SSIS), Cubos OLAP, Modelado Dimensional y Power BI.
@@ -45,9 +45,9 @@
 
 | Proyecto | Descripción | Tecnologías |
 |----------|-------------|-------------|
-| **[Misión Juanito](https://mision-juanito.sonqoworks.dev)** | Aplicación web interactiva full-stack contenerizada en Docker y desplegada en dominio propio. | `Docker` `Web` `Cloudflare` |
-| **[Proyecto 2](https://github.com/gzmandev/tu-repo)** | Sistema web / CRUD con arquitectura N-Capas o MVC conectado a base de datos relacional. | `Java` `JSP` `SQL` |
-| **[Proyecto 3](https://github.com/gzmandev/tu-repo)** | Reemplaza este enlace con otro de tus repositorios (ej. tu sistema en PHP/MySQL o React/Supabase). | `PHP` `MySQL` `Bootstrap` |
+| **[TechStore SAC](https://github.com/gzmandev/techstore-sac-laravel)** | Aplicación web de gestión comercial / e-commerce desarrollada con el framework Laravel. | `Laravel` `PHP` `MySQL` |
+| **[Goleo (PA3 POO)](https://github.com/gzmandev/goleo-pa3-poo)** | Proyecto de aplicación práctica de Programación Orientada a Objetos (arquitectura de clases, colecciones y lógica de negocio). | `Java` `POO` |
+| **[Clan EXILIADOS Web](https://github.com/gzmandev/-clan-exiliados-web)** | Sitio web diseñado y desarrollado para la comunidad/facción de gaming táctico EXILIADOS. | `HTML5` `CSS3` `JavaScript` |
 
 ---
 
