@@ -27,7 +27,7 @@
 Soy estudiante de **Ingeniería de Software en ISIL** (ubicado en el **Quinto Superior** con promedio destacado de **18.33/20**). Cuento con la **Certificación en Tecnologías de Desarrollo de Software** completa y me apasiona diseñar arquitecturas backend escalables, optimizar bases de datos y construir aplicaciones web modernas.
 
 - 🔭 **Enfoque actual:** Patrones de arquitectura (N-Capas, MVC), optimización de bases de datos relacionales y desarrollo full-stack.
-- 🎓 **Logros académicos:** 2 períodos en el Cuadro de Mérito, nota máxima (20) en Matemática Aplicada, (19) en Programación Avanzada de Base de Datos y (19) en Diseño de Base de Datos.
+- 🎓 **Cursos relevantes:** Programación Avanzada de Base de Datos, Programación Orientada a Objetos, Desarrollo de Aplicaciones, Análisis y Diseño de Sistemas, Analítica de Sistemas Empresariales, Inteligencia Artificial Aplicada y Gestión de Proyectos.
 - 🌱 **Aprendiendo continuamente:** Docker, CI/CD, arquitecturas en la nube y optimización de consultas SQL complejas.
 
 ---
